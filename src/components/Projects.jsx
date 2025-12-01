@@ -35,7 +35,7 @@ const projects = [
     title: "PDF → DOCX Converter App",
     desc: "Upload a PDF → Convert to DOCX → Download editable file.",
     tech: "pdf2docx OR pypandoc, PyMuPDF (fitz) OR pdfminer.six, FastAPI / Flask, Render (Web Service)",
-    demo: "https://favicon-generator-wz3y.onrender.com/",
+    demo: "https://pdf-to-docx-yuk2.onrender.com/",
   },
 ];
 

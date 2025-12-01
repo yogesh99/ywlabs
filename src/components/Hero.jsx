@@ -31,8 +31,9 @@ export default function Hero() {
           </h1>
 
           <p className="mt-5 text-lg text-gray-300 max-w-xl leading-relaxed">
-            AI Engineer & Full-Stack Developer focused on building powerful AI
-            tools, modern UI, and high-performance applications.
+            AI Enthusiastic & Full-Stack Developer focused on building powerful
+            Python, ReactJS and AI tools, modern UI, and high-performance
+            applications.
           </p>
 
           <div className="mt-8 flex gap-4">
@@ -79,15 +80,6 @@ export default function Hero() {
               <p className="text-gray-300 text-sm">
                 AI · Automation · Full-Stack
               </p>
-
-              <a
-                href="/Resume_YogeshWaradkar.pdf"
-                download="Resume_YogeshWaradkar.pdf"
-                Download
-                className="mt-6 px-6 py-2 rounded-xl border border-white/20 hover:bg-white/10 transition"
-              >
-                Resume
-              </a>
             </div>
           </div>
         </div>

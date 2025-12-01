@@ -44,7 +44,7 @@ export default function AISection() {
               <p className="text-gray-400 text-sm">{a.tech}</p>
             </div>
 
-            <div className="px-4 py-1 rounded-2xl text-sm bg-white/10 border border-white/20">
+            <div className="px-2 py-7 rounded-sm  text-sm bg-white/10 border border-white/20 align-middle">
               {a.status}
             </div>
           </div>
