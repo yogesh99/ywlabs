@@ -1,8 +1,9 @@
 const skills = [
-  { name: "React", level: 90 },
-  { name: "Node.js", level: 80 },
+  { name: "ReactJS", level: 90 },
+  { name: "JavaScript", level: 85 },
   { name: "Python", level: 85 },
-  { name: "AI / ML", level: 70 },
+  { name: "AI / ML", level: 75 },
+  { name: "NodeJS", level: 80 },
   { name: "Tailwind CSS", level: 85 },
 ];
 

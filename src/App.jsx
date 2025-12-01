@@ -87,20 +87,20 @@ export default function App() {
       {/* FOOTER */}
       <footer className="mt-20 py-10 text-center bg-white/5 backdrop-blur-xl border-t border-white/10 text-gray-400">
         <p className="text-sm">
-          © {new Date().getFullYear()} Yogesh Waradkar — Built with React +
+          © {new Date().getFullYear()} Yogesh Waradkar - Built with React +
           Tailwind v4
         </p>
 
         <div className="mt-4 flex justify-center gap-6 text-gray-300 text-lg">
           <a
-            href="https://github.com/yourhandle"
+            href="https://github.com/yogesh99"
             target="_blank"
             className="hover:text-white"
           >
             GitHub
           </a>
           <a
-            href="https://linkedin.com/in/yourhandle"
+            href="https://www.linkedin.com/in/yogesh-w-68a9161a"
             target="_blank"
             className="hover:text-white"
           >

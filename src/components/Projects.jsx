@@ -20,8 +20,22 @@ const projects = [
   {
     title: "Demo NGO Website Template",
     desc: "Showcasing the use of Modern CSS and ReactJS and created a template for the same.",
-    tech: "Python, Flask, Python Libraries -  ",
+    tech: "ReactJS, Progressive Web App (PWA), Modern CSS  ",
     demo: "https://yogesh99.github.io/ngo-website/",
+  },
+
+  {
+    title: "Favicon Generator",
+    desc: "Converts a single PNG or JPEG image into multiple favicon sizes (16×16, 32×32, 64×64, 128×128, 256×256) and download the zip file.",
+    tech: "Pillow (PIL), FastAPI/Flask, python-multipart",
+    demo: "https://favicon-generator-wz3y.onrender.com/",
+  },
+
+  {
+    title: "PDF → DOCX Converter App",
+    desc: "Upload a PDF → Convert to DOCX → Download editable file.",
+    tech: "pdf2docx OR pypandoc, PyMuPDF (fitz) OR pdfminer.six, FastAPI / Flask, Render (Web Service)",
+    demo: "https://favicon-generator-wz3y.onrender.com/",
   },
 ];
 
